@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5eee6;
+    color: #3e2723;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    background: #4e342e;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.leader-section {
+    background: #fff8e1;
+    border: 2px solid #ffc107;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.leader-section h2 {
+    margin-bottom: 15px;
+    color: #795548;
+}
+
+#leader {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b8860b;
+}
+
+.section-title {
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.coffee-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.coffee-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.coffee-card:hover {
+    transform: translateY(-5px);
+}
+
+.coffee-card.leader {
+    border-color: #ffc107;
+    background: #fffde7;
+}
+
+.coffee-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.coffee-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.vote-count {
+    font-size: 20px;
+    font-weight: bold;
+    color: #795548;
+    margin-bottom: 20px;
+}
+
+.vote-btn {
+    background: #6f4e37;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.vote-btn:hover {
+    background: #4e342e;
+}
+
+.vote-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.message {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #795548;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .coffee-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .coffee-container {
+        grid-template-columns: 1fr;
+    }
+
+    .coffee-card {
+        padding: 20px;
+    }
+
+}
