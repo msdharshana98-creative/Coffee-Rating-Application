@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coffee Rating Application</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>☕ Coffee Rating Application</h1>
+            <p>Vote for your favorite coffee!</p>
+        </header>
+
+        <section class="leader-section">
+            <h2>🏆 Coffee Leaderboard</h2>
+            <p id="leader">Loading leaderboard...</p>
+        </section>
+
+        <h2 class="section-title">Our Coffee Menu</h2>
+
+        <div id="coffeeContainer" class="coffee-container">
+
+            <p>Loading coffees...</p>
+
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <footer>
+            <p>Coffee Rating Application | Python Flask Project</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
